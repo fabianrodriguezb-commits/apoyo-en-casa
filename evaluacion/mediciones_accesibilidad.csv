@@ -1,0 +1,22 @@
+tecnica,elemento,valor_medido,minimo_o_criterio,resultado
+contraste,texto principal #16213a sobre blanco,16.00,4.5,cumple
+contraste,texto secundario #5d6b7c sobre blanco,5.44,4.5,cumple
+contraste,texto secundario sobre #f6f8fa,5.11,4.5,cumple
+contraste,texto secundario sobre #eef2f6,4.84,4.5,cumple
+contraste,texto blanco sobre #0f5c58,7.80,4.5,cumple
+contraste,etiqueta mas proxima #0b4643 sobre #e3f3f0,9.31,4.5,cumple
+contraste,etiqueta pendiente #b45309 sobre #fef3c7,4.51,4.5,cumple
+contraste,anillo de foco #f59e0b sobre blanco,2.15,3.0,no cumple
+contraste,anillo de foco #f59e0b sobre #f6f8fa,2.02,3.0,no cumple
+objetivo tactil,boton Volver (px),48x31,24x24 (WCAG 2.5.8 AA),cumple AA; menor a 44 px
+objetivo tactil,dias del calendario (px),41x34,24x24 (WCAG 2.5.8 AA),cumple AA; menor a 44 px
+teclado,pantalla 1 selector de estudiante,0 elementos enfocables (2 tarjetas div),WCAG 2.1.1,no cumple
+teclado,pantalla 2 inicio,2 botones (1 tarjeta div no enfocable),WCAG 2.1.1,no cumple
+teclado,pantalla 3 agenda,32 botones,WCAG 2.1.1,cumple
+teclado,pantalla 4 ficha,4 botones,WCAG 2.1.1,cumple
+teclado,pantalla 5 material,3 botones,WCAG 2.1.1,cumple
+teclado,pantalla 6 confirmacion,2 botones,WCAG 2.1.1,cumple
+teclado,foco tras cambiar de pantalla,vuelve al body,WCAG 2.4.3,no cumple
+reflujo,ventana de 320 px en las 6 pantallas,sin scroll horizontal,WCAG 1.4.10,cumple
+estructura,lang del documento,es,WCAG 3.1.1,cumple
+estructura,aria-live en todo el contenedor del telefono,presente,WCAG 4.1.3,observacion
